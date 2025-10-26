@@ -1,0 +1,17 @@
+ <Window x:Class="TabletopMap.DicePickerWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Pick Die" Width="260" Height="180"
+ WindowStartupLocation="CenterOwner"
+ ResizeMode="NoResize" Background="#282828">
+ <UniformGrid Rows="3" Columns="3" Margin="10" >
+ <Button Content="d4" Click="OnPick" Margin="4"/>
+
+<Button Content="d6" Click="OnPick" Margin="4"/>
+ <Button Content="d8" Click="OnPick" Margin="4"/>
+ <Button Content="d10" Click="OnPick" Margin="4"/>
+ <Button Content="d12" Click="OnPick" Margin="4"/>
+ <Button Content="d20" Click="OnPick" Margin="4"/>
+ <Button Content="d100" Click="OnPick" Margin="4"/>
+ </UniformGrid>
+ </Window>
